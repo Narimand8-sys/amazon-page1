@@ -1,0 +1,147 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f6f6f6;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #131921;
+  color: white;
+  padding: 15px 30px;
+}
+
+.search-bar input {
+  padding: 8px;
+  width: 300px;
+  border-radius: 4px 0 0 4px;
+  border: none;
+}
+ذ
+.search-bar button {
+  padding: 8px 15px;
+  background-color: #febd69;
+  border: none;
+  cursor: pointer;
+}
+
+.product-container {
+  display: flex;
+  max-width: 1200px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  gap: 40px;
+  border-radius: 8px;
+}
+
+.product-gallery {
+  flex: 1;
+}
+
+.main-image img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.thumbnail-list {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.thumbnail-list img {
+  width: 70px;
+  height: 70px;
+  border: 1px solid #ddd;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.thumbnail-list img:hover {
+  border-color: #e47911;
+}
+
+.product-details {
+  flex: 1.2;
+}
+
+.product-details h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.price-box {
+  margin: 15px 0;
+}
+
+.price {
+  font-size: 28px;
+  color: #b12704;
+  font-weight: bold;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #767676;
+  margin: 0 10px;
+}
+
+.badge {
+  background-color: #cc0c39;
+  color: white;
+  padding: 3px 8px;
+  font-size: 12px;
+  border-radius: 3px;
+}
+
+.options {
+  margin: 20px 0;
+}
+
+.opt-btn {
+  padding: 8px 15px;
+  margin-left: 5px;
+  border: 1px solid #ccc;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.opt-btn.active {
+  border-color: #e47911;
+  background-color: #fef8f2;
+}
+
+.actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.btn-add-cart, .btn-buy-now {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-add-cart {
+  background-color: #ffd814;
+}
+
+.btn-buy-now {
+  background-color: #ffa41c;
+}

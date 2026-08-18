@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artscope Christmas Runner</title>
+  <link rel="stylesheet" href="amazon.css">
+  <style>
+    .sub-navbar {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background-color: #232f3e;
+      color: white;
+      padding: 8px 30px;
+      font-size: 14px;
+    }
+
+    .sub-navbar a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .sub-navbar a:hover {
+      color: #febd69;
+    }
+
+    .sub-navbar .nav-left-links {
+      margin-right: auto;
+      display: flex;
+      gap: 15px;
+    }
+
+    .select-input {
+      padding: 5px 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    /* تنسيقات ألبوم الصور */
+    .product-container {
+      display: flex;
+      gap: 40px;
+      padding: 20px 30px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .product-gallery {
+      display: flex;
+      flex-direction: row-reverse;
+      gap: 15px;
+      align-items: flex-start;
+    }
+
+    .thumbnail-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .thumbnail-list img {
+      width: 60px;
+      height: 60px;
+      object-fit: cover;
+      border: 1px solid #a6a6a6;
+      border-radius: 4px;
+      cursor: pointer;
+      padding: 2px;
+      transition: all 0.2s ease;
+    }
+
+    .thumbnail-list img:hover,
+    .thumbnail-list img.active-thumb {
+      border-color: #e77600;
+      box-shadow: 0 0 3px rgba(228, 121, 17, 0.5);
+    }
+
+    .main-image {
+      width: 450px;
+      height: 450px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid #e7e7e7;
+      border-radius: 4px;
+      padding: 10px;
+      background-color: #fff;
+    }
+
+    .main-image img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">متجري</div>
+    <div class="search-bar">
+      <input type="text" placeholder="ابحث عن منتج...">
+      <button>بحث</button>
+    </div>
+    <div class="cart-icon">🛒 السلة (<span id="cart-count">0</span>)</div>
+  </header>
+
+  <nav class="sub-navbar">
+    <a href="#">جميع الأقسام</a>
+    
+    <div class="nav-left-links">
+      <a href="#">Today's Deals</a>
+      <a href="#">Customer Service</a>
+      <a href="#">Prime Video</a>
+      <a href="#">Registry</a>
+      <a href="#">Gift Cards</a>
+      <a href="#">Sell</a>
+    </div>
+  </nav>
+
+  <main class="product-container">
+    
+    <!-- ألبوم الصور -->
+    <section class="product-gallery">
+      <div class="main-image">
+        <img id="current-img" src="photo2.jpg" alt="مفرش طاولة ذهبي">
+      </div>
+
+      <div class="thumbnail-list">
+        <img src="photo2.jpg" class="active-thumb" onclick="changeImage(this)" alt="صورة رئيسية للمفرش">
+        <img src="photo3.jpg" onclick="changeImage(this)" alt="عرض المفرش مع الشموع">
+        <img src="photo4.jpg" onclick="changeImage(this)" alt="زاوية جانبية للمفرش">
+        <img src="photo5.jpg" onclick="changeImage(this)" alt="تفاصيل القماش والحافة">
+        <img src="photo6.jpg" onclick="changeImage(this)" alt="مقاومة السوائل وسهولة التنظيف">
+        <img src="photo7.jpg" onclick="changeImage(this)" alt="جدول المقاسات">
+      </div>
+    </section>
+
+    <!-- تفاصيل المنتج -->
+    <section class="product-details">
+      <h1>مفرش طاولة شاش ذهبي للكريسماس من Artscope (28x120 بوصة)</h1>
+      <div class="rating">⭐⭐⭐⭐☆ (1,134 تقييم)</div>
+      
+      <div class="price-box">
+        <span class="price">$17.98</span>
+        <span class="old-price">$22.99</span>
+        <span class="badge">خصم 22%</span>
+      </div>
+
+      <p class="description">
+        مفرش طاولة أنيق ومزين بتفاصيل براقة، مثالي لديكورات المطبخ وطاولة الطعام في العطلات والشتاء.
+      </p>
+
+      <div class="options">
+        <div class="option-group">
+          <label>اللون:</label>
+          <button class="opt-btn active">بيج/ذهبي</button>
+          <button class="opt-btn">أحمر/ذهبي</button>
+          <button class="opt-btn">فضي/أبيض</button>
+        </div>
+
+        <div class="option-group" style="margin-top: 15px;">
+          <label>المقاس:</label>
+          <select class="select-input">
+            <option>28x120 بوصة</option>
+            <option>28x140 بوصة</option>
+            <option>28x160 بوصة</option>
+          </select>
+        </div>
+
+        <div class="option-group" style="margin-top: 15px;">
+          <label>الكمية:</label>
+          <select class="select-input" id="quantity">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+            <option value="4">4</option>
+          </select>
+        </div>
+
+        <div class="stock-status" style="margin-top: 15px; color: #007600; font-weight: bold;">
+          متوفر في المخزون
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn-add-cart">إضافة إلى السلة</button>
+        <button class="btn-buy-now">شراء الآن</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    function changeImage(element) {
+      document.getElementById('current-img').src = element.src;
+      
+      const thumbnails = document.querySelectorAll('.thumbnail-list img');
+      thumbnails.forEach(thumb => thumb.classList.remove('active-thumb'));
+      
+      element.classList.add('active-thumb');
+    }
+
+    const addCartBtn = document.querySelector('.btn-add-cart');
+    const cartCount = document.getElementById('cart-count');
+    const quantitySelect = document.getElementById('quantity');
+    let count = 0;
+
+    addCartBtn.addEventListener('click', () => {
+      count += parseInt(quantitySelect.value);
+      cartCount.textContent = count;
+    });
+  </script>
+</body>
+</html>
