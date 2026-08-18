@@ -1,8 +1,7 @@
 🛒 مشروع صفحة منتج أمازون (Amazon Product Page)
 
 🔗 رابط المعاينة المباشرة (Live Website):
-[اضغط هنا لعرض الموقع الحيي](https://nariman8-sys.github.io/amazon-page1/)
-
+Click Here. https://narimand8-sys.github.io/amazon-page1/
 عن المشروع
 قمنا بتصميم وبناء صفحة منتج لمفرش طاولة كريسماس من Artscope تحاكي شكل وتصميم موقع أمازون الشهير.
 
